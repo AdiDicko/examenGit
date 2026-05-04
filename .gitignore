@@ -1,5 +1,7 @@
+# Fichiers Word
 *.doc
 *.docx
 *.docm
 
+# Fichiers temporaires Word
 ~$*.docx
